@@ -1,10 +1,11 @@
 name: SatViewer3D X Bot Automation
 
 on:
-  schedule:
-    # 🛰️ アカウント保護とスパム回避のため、1日1回・夜の天体観測ゴールデンタイムに限定実行
-    # UTC 11:00 = JST 20:00 (毎日 夜8時)
-    - cron: '0 11 * * *'
+  # 定期実行は無効化済み（必要時のみ手動の workflow_dispatch で実行可能）
+  # schedule:
+  #   # 🛰️ アカウント保護とスパム回避のため、1日1回・夜の天体観測ゴールデンタイムに限定実行
+  #   # UTC 11:00 = JST 20:00 (毎日 夜8時)
+  #   - cron: '0 11 * * *'
   workflow_dispatch: # GitHubのWeb画面から「Run workflow」で手動テスト実行可能
 
 jobs:
